@@ -27,5 +27,6 @@ aws iam list-users
 #list lambda functions
 echo "print list of lambda functions"
 aws lambda list-functions
+echo "There are no lambda functions"
 
 #script ends
